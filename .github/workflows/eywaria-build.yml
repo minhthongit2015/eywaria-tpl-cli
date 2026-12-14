@@ -35,6 +35,10 @@ on:
         description: "What to build, separated by commas. Empty builds everything the app has"
         required: false
         type: string
+      app:
+        description: "The app whose files to build, by its id. Empty builds every app the repository has"
+        required: false
+        type: string
 
 permissions:
   contents: read
