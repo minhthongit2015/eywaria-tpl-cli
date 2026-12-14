@@ -1,0 +1,46 @@
+{
+  "name": "@eywaria-tpl-cli/cli",
+  "version": "1.0.0",
+  "description": "TypeScript CLI application template (Commander wiring, subcommands, shipped binary)",
+  "type": "module",
+  "bin": {
+    "my-cli": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch --conditions=development src/index.ts",
+    "build": "tsup",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "8.4.3",
+    "@eywaria-tpl-cli/client": "workspace:*",
+    "@eywaria-tpl-cli/core": "workspace:*",
+    "@eywaria-tpl-cli/eywarian": "workspace:*",
+    "@eywaria-libs/time-utils": "workspace:*",
+    "chalk": "5.6.2",
+    "cli-table3": "0.6.5",
+    "commander": "14.0.3",
+    "ora": "9.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "tsup": "8.5.1",
+    "tsx": "4.22.3",
+    "typescript": "6.0.3"
+  },
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    },
+    "./commands": {
+      "types": "./src/commands/index.ts",
+      "import": "./src/commands/index.ts"
+    }
+  }
+}

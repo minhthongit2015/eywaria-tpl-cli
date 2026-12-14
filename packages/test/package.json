@@ -1,0 +1,26 @@
+{
+  "name": "@eywaria-tpl-cli/test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The only package that owns test files — config, the core API, the commands, the eywarian contract, and the client bootstrap",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria/eywaria-client": "workspace:*",
+    "@eywaria/eywarian-core": "workspace:*",
+    "@eywaria-tpl-cli/cli": "workspace:*",
+    "@eywaria-tpl-cli/client": "workspace:*",
+    "@eywaria-tpl-cli/core": "workspace:*",
+    "@eywaria-tpl-cli/eywarian": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "typescript": "6.0.3",
+    "vitest": "4.1.7"
+  }
+}
